@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+
+    <title>TrendApp Group — Rəqəmsal həllər</title>
+    <meta name="description" content="TrendApp Group — müxtəlif sahələr üçün proqram təminatı, veb platformalar və rəqəmsal məhsullar hazırlayan texnologiya şirkəti.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="TrendApp Group — Rəqəmsal həllər">
+    <meta property="og:description" content="Müasir texnologiyalar, innovativ yanaşma və müxtəlif sahələr üçün rəqəmsal həllər.">
+    <meta property="og:image" content="https://ventodelsud1.github.io/Trendapp/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- Security: only load files from this site and Google Fonts -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<script src="theme-init.js"></script>
+
+<!-- Icon sprite -->
+<svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 20V9"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7 4.7 1.8-4.7 1.8L12 16l-1.8-4.7-4.7-1.8 4.7-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+    <symbol id="i-system" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9.5 2.5v3.5M14.5 2.5v3.5M9.5 18v3.5M14.5 18v3.5M2.5 9.5H6M2.5 14.5H6M18 9.5h3.5M18 14.5h3.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17L17 7M8 7h9v9"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3.5h3.5l2 5-2.5 1.6a11 11 0 0 0 5.9 5.9l1.6-2.5 5 2V19a2 2 0 0 1-2 2A17 17 0 0 1 3 5.5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5.5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2V7M3 13h18"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+</svg>
+
+<header class="header" id="header">
+    <div class="container header-inner">
+        <a href="#home" class="logo" aria-label="TrendApp Group">
+            <img class="logo-img logo-on-light" src="assets/logo.svg" alt="TrendApp" width="188" height="45">
+            <img class="logo-img logo-on-dark" src="assets/logo-white.svg" alt="" aria-hidden="true" width="188" height="45">
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+            <a href="#home" data-i18n="navHome">Ana səhifə</a>
+            <a href="#platforms" data-i18n="navPlatforms">Platformalar</a>
+            <a href="#about" data-i18n="navAbout">Haqqımızda</a>
+            <a href="#contact" data-i18n="navContact">Əlaqə</a>
+            <a href="https://www.trendapp.az/signup" class="nav-register" data-i18n="contactButton">Qeydiyyat</a>
+        </nav>
+
+        <div class="header-right">
+            <div class="languages" role="group" aria-label="Language">
+                <svg class="icon icon-globe" aria-hidden="true"><use href="#i-globe"/></svg>
+                <button type="button" data-lang="az" class="active" aria-pressed="true">AZ</button>
+                <button type="button" data-lang="ru" aria-pressed="false">RU</button>
+                <button type="button" data-lang="en" aria-pressed="false">EN</button>
+                <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+            </div>
+
+            <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
+                <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+                <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+            </button>
+
+            <a href="https://www.trendapp.az/signup" class="btn btn-outline btn-sm contact-button" data-i18n="contactButton">Qeydiyyat</a>
+
+            <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
+                <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+                <svg class="icon icon-close"><use href="#i-close"/></svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <!-- ================= HOME ================= -->
+    <section class="page active-page" id="home">
+
+        <section class="hero">
+            <div class="container hero-grid hero-grid--single">
+                <div class="hero-content">
+                    <p class="label" data-i18n="heroLabel">TRENDAPP GROUP · RƏQƏMSAL HƏLLƏR</p>
+                    <h1 class="display" data-i18n="heroTitle">Layihələrimiz bir platformada.</h1>
+                    <p class="lead" data-i18n="heroText">Müasir texnologiyalar, innovativ yanaşma və müxtəlif sahələr üçün rəqəmsal həllər.</p>
+                    <div class="hero-actions">
+                        <a href="#platforms" class="btn btn-primary">
+                            <span data-i18n="heroButton">Platformalara bax</span>
+                            <svg class="icon"><use href="#i-arrow"/></svg>
+                        </a>
+                        <a href="#contact" class="arrow-link">
+                            <span data-i18n="navContact">Əlaqə</span>
+                            <svg class="icon"><use href="#i-arrow"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="container hero-strip">
+                <div class="strip-item">
+                    <svg class="icon"><use href="#i-code"/></svg>
+                    <span data-i18n="direction1Title">Proqram təminatı</span>
+                </div>
+                <div class="strip-item">
+                    <svg class="icon"><use href="#i-web"/></svg>
+                    <span data-i18n="direction2Title">Veb platformalar</span>
+                </div>
+                <div class="strip-item">
+                    <svg class="icon"><use href="#i-ai"/></svg>
+                    <span data-i18n="direction3Title">Süni intellekt</span>
+                </div>
+                <div class="strip-item">
+                    <svg class="icon"><use href="#i-system"/></svg>
+                    <span data-i18n="direction4Title">Rəqəmsal sistemlər</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statement -->
+        <section class="section">
+            <div class="container statement">
+                <div>
+                    <p class="label" data-i18n="introLabel">TRENDAPP GROUP</p>
+                    <h2 class="serif-title" data-i18n="introTitle">Texnologiya ilə yeni imkanlar yaradırıq.</h2>
+                </div>
+                <div class="statement-text">
+                    <p data-i18n="whyText">Biz hər layihənin arxasında duran ehtiyacı anlamağa çalışırıq. Məqsədimiz yalnız proqram yazmaq deyil, real problemləri həll edən, rahat və faydalı texnoloji məhsullar yaratmaqdır.</p>
+                    <a href="#about" class="arrow-link">
+                        <span data-i18n="whyButton">Şirkətimiz haqqında</span>
+                        <svg class="icon"><use href="#i-arrow"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="container stats">
+                <div class="stat">
+                    <span class="stat-value" data-count="4">4</span>
+                    <span class="stat-label" data-i18n="statDirections">Fəaliyyət istiqaməti</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-count="4">4</span>
+                    <span class="stat-label" data-i18n="statLanguages">Dil dəstəyi</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value" data-count="1">1</span>
+                    <span class="stat-label" data-i18n="statPlatforms">Aktiv platforma</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-value">+1</span>
+                    <span class="stat-label" data-i18n="statNew">Yeni layihə hazırlanır</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business line: platform -->
+        <section class="vertical">
+            <div class="container vertical-grid">
+                <div class="vertical-text">
+                    <p class="label" data-i18n="platformLabel">MƏHSULLARIMIZ</p>
+                    <h2 class="serif-title" data-i18n="trendTitle">İnsan potensialını ölçmək üçün texnologiya.</h2>
+                    <p data-i18n="trendShort">Kompetensiya, koqnitiv qabiliyyət və dil qiymətləndirmə platforması.</p>
+                    <div class="vertical-actions">
+                        <a href="https://www.trendapp.az/" target="_blank" rel="noopener" class="btn btn-primary">
+                            <span data-i18n="openPlatform">Platformaya keç</span>
+                            <svg class="icon"><use href="#i-external"/></svg>
+                        </a>
+                        <a href="#platforms" class="arrow-link">
+                            <span data-i18n="previewButton">Bütün platformalar →</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="vertical-visual">
+                    <figure class="shot shot-dark">
+                        <img src="assets/product/cognitive.webp" alt="TrendApp: koqnitiv qabiliyyət nəticələri" width="1288" height="688" loading="lazy">
+                    </figure>
+                    <figure class="shot shot-dark shot-offset">
+                        <img src="assets/product/proctoring.webp" alt="TrendApp: kamera nəzarəti və risk statusu" width="1288" height="688" loading="lazy">
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Principles -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label" data-i18n="whyLabel">NİYƏ TRENDAPP?</p>
+                    <h2 class="serif-title" data-i18n="whyTitle">İdeyadan hazır rəqəmsal məhsula qədər.</h2>
+                </div>
+
+                <div class="principles">
+                    <div class="principle">
+                        <span class="principle-num">01</span>
+                        <p data-i18n="why1">Müasir texnologiyalardan istifadə</p>
+                    </div>
+                    <div class="principle">
+                        <span class="principle-num">02</span>
+                        <p data-i18n="why2">Layihəyə uyğun fərdi yanaşma</p>
+                    </div>
+                    <div class="principle">
+                        <span class="principle-num">03</span>
+                        <p data-i18n="why3">İstifadəçi təcrübəsinə diqqət</p>
+                    </div>
+                    <div class="principle">
+                        <span class="principle-num">04</span>
+                        <p data-i18n="why4">Davamlı inkişaf və yenilənmə</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta">
+            <div class="container cta-inner">
+                <div>
+                    <h2 class="serif-title" data-i18n="contactNoteTitle">Yeni ideyanız var?</h2>
+                    <p data-i18n="contactNoteText">Layihəniz haqqında bizə yazın. İdeyanızı müzakirə etmək və uyğun texnoloji həll tapmaqdan məmnun olarıq.</p>
+                </div>
+                <a href="#contact" class="btn btn-light">
+                    <span data-i18n="navContact">Əlaqə</span>
+                    <svg class="icon"><use href="#i-arrow"/></svg>
+                </a>
+            </div>
+        </section>
+
+    </section>
+
+    <!-- ================= PLATFORMS ================= -->
+    <section class="page" id="platforms">
+
+        <div class="page-hero">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-i18n="navHome">Ana səhifə</a><span>/</span><span data-i18n="navPlatforms">Platformalar</span></nav>
+                <p class="label" data-i18n="platformLabel">MƏHSULLARIMIZ</p>
+                <h1 class="serif-title" data-i18n="platformTitle">Rəqəmsal platformalarımız</h1>
+                <p class="lead" data-i18n="platformSubtitle">Fərqli ehtiyaclar və sahələr üçün hazırlanmış texnoloji həllər.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container">
+                <div class="portfolio">
+                    <a class="portfolio-row" href="https://www.trendapp.az/" target="_blank" rel="noopener">
+                        <span class="portfolio-num">01</span>
+                        <div class="portfolio-main">
+                            <h3>TrendApp</h3>
+                            <p data-i18n="trendShort">Kompetensiya, koqnitiv qabiliyyət və dil qiymətləndirmə platforması.</p>
+                        </div>
+                        <span class="status status-live" data-i18n="activePlatform">AKTİV PLATFORMA</span>
+                        <span class="portfolio-go"><svg class="icon"><use href="#i-external"/></svg></span>
+                    </a>
+
+                    <div class="portfolio-row portfolio-row--soon">
+                        <span class="portfolio-num">02</span>
+                        <div class="portfolio-main">
+                            <h3 data-i18n="newPlatform">Yeni platforma</h3>
+                            <p data-i18n="newPlatformText">Yeni rəqəmsal layihəmiz üzərində işləyirik.</p>
+                        </div>
+                        <span class="status" data-i18n="comingSoon">Tezliklə</span>
+                        <span class="portfolio-go"></span>
+                    </div>
+                </div>
+
+                <div class="story">
+                    <div class="story-text">
+                        <p class="label" data-i18n="storyLabel">TRENDAPP HAQQINDA</p>
+                        <h2 class="serif-title" data-i18n="storyTitle">Təxmin deyil — sübut.</h2>
+                        <p data-i18n="storyP1">TrendApp-ı sadə bir suala cavab vermək üçün yaratdıq: namizəd bu rol üçün həqiqətən uyğundurmu? CV və müsahibə təəssürat yaradır, amma ölçülə bilən nəticə vermir.</p>
+                        <p data-i18n="storyP2">Platforma hər namizədi rolun tələb etdiyi dəqiq kompetensiya profilinə görə qiymətləndirir. Kompetensiya, koqnitiv qabiliyyət və dil bacarıqları bir yerdə ölçülür, testlər kamera nəzarəti altında keçir, nəticə isə TrendApp süni intellekt sistemi ilə dəstəklənən hesabatda toplanır.</p>
+                        <p data-i18n="storyP3">Ölçmək azdır — ona görə TrendApp nəticədən sonra da kömək edir: zəif qalan kompetensiyalar üçün 30, 60 və 90 günlük fərdi inkişaf planı hazırlanır. Metodologiya HR və psixologiya sahəsində 14 ildən çox təcrübəsi olan mütəxəssislər tərəfindən yoxlanılıb.</p>
+                        <a href="https://www.trendapp.az/" target="_blank" rel="noopener" class="btn btn-primary">
+                            <span data-i18n="visitTrend">TrendApp platformasına daxil ol</span>
+                            <svg class="icon"><use href="#i-external"/></svg>
+                        </a>
+                    </div>
+                    <figure class="shot story-shot">
+                        <img src="assets/product/candidates.webp" alt="TrendApp: namizədlərin uyğunluq faizi və kompetensiya müqayisəsi" width="1180" height="840" loading="lazy">
+                        <figcaption data-i18n="shotCaption">trendapp.az platformasından görüntü</figcaption>
+                    </figure>
+                </div>
+
+                <div class="facts">
+                    <div class="fact"><span class="fact-value">36</span><span class="fact-label" data-i18n="fact1">kompetensiya</span></div>
+                    <div class="fact"><span class="fact-value">4</span><span class="fact-label" data-i18n="fact2">dil: AZ · RU · EN · TR</span></div>
+                    <div class="fact"><span class="fact-value">144</span><span class="fact-label" data-i18n="fact3">inkişaf resursu</span></div>
+                    <div class="fact"><span class="fact-value">14+</span><span class="fact-label" data-i18n="fact4">il HR və psixologiya təcrübəsi</span></div>
+                </div>
+
+                <div class="steps">
+                    <div class="section-head">
+                        <p class="label" data-i18n="stepsLabel">NECƏ İŞLƏYİR</p>
+                        <h2 class="serif-title" data-i18n="stepsTitle">Üç addımda nəticə</h2>
+                    </div>
+                    <div class="principles principles--3">
+                        <div class="principle"><span class="principle-num">01</span><h3 data-i18n="step1Title">Profil seçilir</h3><p data-i18n="step1Text">Rol üçün lazım olan kompetensiyalar seçilir — hazır şablondan və ya sıfırdan.</p></div>
+                        <div class="principle"><span class="principle-num">02</span><h3 data-i18n="step2Title">Dəvət və test</h3><p data-i18n="step2Text">Namizəd bir linklə dəvət olunur və testi kamera nəzarəti altında, istədiyi dildə keçir.</p></div>
+                        <div class="principle"><span class="principle-num">03</span><h3 data-i18n="step3Title">Hesabat və sertifikat</h3><p data-i18n="step3Text">Bir neçə dəqiqəyə uyğunluq hesabatı hazır olur; fərdi istifadəçi təsdiqlənən sertifikat alır.</p></div>
+                    </div>
+                </div>
+
+                <div class="gallery">
+                    <p class="label" data-i18n="galleryLabel">PLATFORMADAN GÖRÜNTÜLƏR</p>
+                    <div class="gallery-grid">
+                        <figure class="shot shot-dark">
+                            <img src="assets/product/cognitive.webp" alt="TrendApp: koqnitiv qabiliyyət nəticələri" width="1288" height="688" loading="lazy">
+                            <figcaption data-i18n="shotCognitive">Koqnitiv qabiliyyət nəticələri</figcaption>
+                        </figure>
+                        <figure class="shot shot-dark">
+                            <img src="assets/product/proctoring.webp" alt="TrendApp: kamera nəzarəti və risk statusu" width="1288" height="688" loading="lazy">
+                            <figcaption data-i18n="shotProctoring">Kamera nəzarəti və risk statusu</figcaption>
+                        </figure>
+                        <figure class="shot shot-wide">
+                            <img src="assets/product/library.webp" alt="TrendApp: test kitabxanası" width="2684" height="372" loading="lazy">
+                            <figcaption><b data-i18n="libraryTitle">Test kitabxanası</b> — <span data-i18n="libraryText">Davranış, koqnitiv və dil bacarıqları üzrə hazır qiymətləndirmələr.</span></figcaption>
+                        </figure>
+                    </div>
+                </div>
+
+                <div class="audiences">
+                    <div class="audience">
+                        <h3 data-i18n="forPersonsTitle">Fərdi şəxslər üçün</h3>
+                        <p data-i18n="forPersonsText">Testi seçin, keçin və nəticənizlə birlikdə təsdiqlənən sertifikat alın.</p>
+                    </div>
+                    <div class="audience">
+                        <h3 data-i18n="forBusinessTitle">Bizneslər üçün</h3>
+                        <p data-i18n="forBusinessText">Namizədləri dəvət edin, avtomatik hesabatlar, reytinq və müqayisə əldə edin.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="page" id="about">
+
+        <div class="page-hero">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-i18n="navHome">Ana səhifə</a><span>/</span><span data-i18n="navAbout">Haqqımızda</span></nav>
+                <p class="label" data-i18n="aboutLabel">HAQQIMIZDA</p>
+                <h1 class="serif-title" data-i18n="aboutTitle">Biz kimik?</h1>
+                <p class="lead" data-i18n="aboutSubtitle">İdeyaları rəqəmsal məhsullara çevirən gənc texnologiya şirkəti.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container about-grid">
+                <h2 class="serif-title" data-i18n="aboutHeading">Gələcəyin rəqəmsal həllərini bu gündən yaradırıq.</h2>
+                <div class="about-text">
+                    <p data-i18n="aboutText1">TrendApp müxtəlif sahələr üçün proqram təminatı və rəqəmsal məhsullar hazırlayan gənc texnologiya şirkətidir. Məqsədimiz real ehtiyacları anlamaq, innovativ ideyaları işlək texnoloji həllərə çevirmək və istifadəçilərin gündəlik işini asanlaşdırmaqdır.</p>
+                    <p data-i18n="aboutText2">Biz hər layihəyə fərdi yanaşırıq. Biznes, təhsil, insan resursları və digər sahələr üçün müasir veb platformalar, idarəetmə sistemləri və xüsusi proqram təminatı üzərində işləyirik.</p>
+                    <p data-i18n="aboutText3">Bizim üçün texnologiya sadəcə kod deyil. O, problemləri həll etmək, prosesləri optimallaşdırmaq və yeni imkanlar yaratmaq vasitəsidir. Buna görə də dizayn, funksionallıq, təhlükəsizlik və istifadə rahatlığını hər layihənin əsas hissəsi hesab edirik.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label" data-i18n="valuesLabel">DƏYƏRLƏRİMİZ</p>
+                </div>
+                <div class="values">
+                    <div class="value-row">
+                        <span class="principle-num">01</span>
+                        <h3 data-i18n="value1Title">İnnovasiya</h3>
+                        <p data-i18n="value1Text">Yeni ideyalar və müasir texnologiyalarla inkişaf.</p>
+                    </div>
+                    <div class="value-row">
+                        <span class="principle-num">02</span>
+                        <h3 data-i18n="value2Title">Fərdi yanaşma</h3>
+                        <p data-i18n="value2Text">Hər layihənin ehtiyaclarına uyğun həllər.</p>
+                    </div>
+                    <div class="value-row">
+                        <span class="principle-num">03</span>
+                        <h3 data-i18n="value3Title">Keyfiyyət</h3>
+                        <p data-i18n="value3Text">Etibarlı, rahat və funksional məhsullar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <p class="label" data-i18n="directionsLabel">NƏ İŞLƏYİRİK?</p>
+                    <h2 class="serif-title" data-i18n="directionsTitle">Fərqli sahələr üçün texnologiya.</h2>
+                </div>
+                <div class="directions">
+                    <article>
+                        <svg class="icon"><use href="#i-code"/></svg>
+                        <h3 data-i18n="direction1Title">Proqram təminatı</h3>
+                        <p data-i18n="direction1Text">Biznes və təşkilatlar üçün xüsusi proqram təminatının hazırlanması.</p>
+                    </article>
+                    <article>
+                        <svg class="icon"><use href="#i-web"/></svg>
+                        <h3 data-i18n="direction2Title">Veb platformalar</h3>
+                        <p data-i18n="direction2Text">Müasir, funksional və istifadəçi dostu veb platformaların yaradılması.</p>
+                    </article>
+                    <article>
+                        <svg class="icon"><use href="#i-ai"/></svg>
+                        <h3 data-i18n="direction3Title">Süni intellekt</h3>
+                        <p data-i18n="direction3Text">Süni intellekt texnologiyalarının rəqəmsal məhsullara inteqrasiyası.</p>
+                    </article>
+                    <article>
+                        <svg class="icon"><use href="#i-system"/></svg>
+                        <h3 data-i18n="direction4Title">Rəqəmsal sistemlər</h3>
+                        <p data-i18n="direction4Text">İş proseslərini asanlaşdıran və optimallaşdıran sistemlər.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="page" id="contact">
+
+        <div class="page-hero">
+            <div class="container">
+                <nav class="crumbs" aria-label="Breadcrumb"><a href="#home" data-i18n="navHome">Ana səhifə</a><span>/</span><span data-i18n="navContact">Əlaqə</span></nav>
+                <p class="label" data-i18n="contactLabel">ƏLAQƏ</p>
+                <h1 class="serif-title" data-i18n="contactTitle">Gəlin birlikdə işləyək.</h1>
+                <p class="lead" data-i18n="contactSubtitle">Sualınız, layihə ideyanız və ya əməkdaşlıq təklifiniz var? Bizimlə əlaqə saxlayın.</p>
+            </div>
+        </div>
+
+        <section class="section">
+            <div class="container contact-layout">
+                <div class="contact-list">
+                    <a class="contact-row" href="tel:+994555443377">
+                        <span class="contact-icon"><svg class="icon"><use href="#i-phone"/></svg></span>
+                        <div>
+                            <h3 data-i18n="phoneLabel">Telefon</h3>
+                            <p data-i18n="phoneHint">Sualınız var? Birbaşa zəng edin.</p>
+                        </div>
+                        <span class="contact-value">+994 55 544 33 77</span>
+                    </a>
+                    <a class="contact-row" href="mailto:info@trendapp.az">
+                        <span class="contact-icon"><svg class="icon"><use href="#i-mail"/></svg></span>
+                        <div>
+                            <h3 data-i18n="supportEmail">Dəstək</h3>
+                            <p data-i18n="supportHint">Platforma ilə bağlı suallar və texniki problemlər.</p>
+                        </div>
+                        <span class="contact-value">info@trendapp.az</span>
+                    </a>
+                    <a class="contact-row" href="mailto:trendapp2026@gmail.com">
+                        <span class="contact-icon"><svg class="icon"><use href="#i-briefcase"/></svg></span>
+                        <div>
+                            <h3 data-i18n="offersEmail">Təkliflər və əməkdaşlıq</h3>
+                            <p data-i18n="offersHint">Layihə ideyaları, tərəfdaşlıq və biznes təklifləri.</p>
+                        </div>
+                        <span class="contact-value">trendapp2026@gmail.com</span>
+                    </a>
+                </div>
+
+                <aside class="contact-aside">
+                    <h2 class="serif-title" data-i18n="contactNoteTitle">Yeni ideyanız var?</h2>
+                    <p data-i18n="contactNoteText">Layihəniz haqqında bizə yazın. İdeyanızı müzakirə etmək və uyğun texnoloji həll tapmaqdan məmnun olarıq.</p>
+                    <div class="aside-actions">
+                        <a href="mailto:trendapp2026@gmail.com" class="btn btn-primary" data-i18n="noteButton">Təklif göndər</a>
+                        <a href="tel:+994555443377" class="btn btn-outline" data-i18n="callButton">Zəng et</a>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-top">
+        <a href="#home" class="logo" aria-label="TrendApp Group">
+            <img class="logo-img logo-on-light" src="assets/logo.svg" alt="TrendApp" width="188" height="45">
+            <img class="logo-img logo-on-dark" src="assets/logo-white.svg" alt="" aria-hidden="true" width="188" height="45">
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+            <a href="#platforms" data-i18n="navPlatforms">Platformalar</a>
+            <a href="#about" data-i18n="navAbout">Haqqımızda</a>
+            <a href="#contact" data-i18n="navContact">Əlaqə</a>
+        </nav>
+    </div>
+
+    <div class="container footer-bottom">
+        <span>© <span id="year"></span> TrendApp Group. <span data-i18n="copyright">Bütün hüquqlar qorunur.</span></span>
+        <span class="footer-legal">
+            <a href="privacy.html" data-i18n="privacyLink">Məxfilik Siyasəti</a>
+            <a href="terms.html" data-i18n="termsLink">İstifadə Şərtləri</a>
+        </span>
+        <span class="footer-contacts">
+            <a href="tel:+994555443377">+994 55 544 33 77</a>
+            <a href="mailto:info@trendapp.az">info@trendapp.az</a>
+        </span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
