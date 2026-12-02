@@ -97,23 +97,72 @@
     <!-- ================= HOME ================= -->
     <section class="page active-page" id="home">
 
-        <section class="hero">
-            <div class="container">
-                <div class="hero-photo">
-                    <img src="assets/photo/workstation.webp" alt="Proqramçının iş yeri: kod yazılmış iki monitor" width="2200" height="1461" fetchpriority="high">
-                    <div class="hero-overlay">
-                        <p class="label label-light" data-i18n="heroLabel">TRENDAPP GROUP · RƏQƏMSAL HƏLLƏR</p>
-                        <h1 class="display" data-i18n="heroTitle">Layihələrimiz bir platformada.</h1>
-                        <p class="hero-text" data-i18n="heroText">Müasir texnologiyalar, innovativ yanaşma və müxtəlif sahələr üçün rəqəmsal həllər.</p>
-                        <div class="hero-actions">
-                            <a href="#platforms" class="btn btn-primary">
-                                <span data-i18n="heroButton">Platformalara bax</span>
-                                <svg class="icon"><use href="#i-arrow"/></svg>
-                            </a>
-                            <a href="#contact" class="arrow-link arrow-link--light">
-                                <span data-i18n="navContact">Əlaqə</span>
-                                <svg class="icon"><use href="#i-arrow"/></svg>
-                            </a>
+        <section class="hero-dark">
+            <svg class="hero-waves" viewBox="0 0 1600 900" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                    <linearGradient id="wave-stroke" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0" stop-color="#f15a24" stop-opacity="0"/>
+                        <stop offset=".45" stop-color="#f15a24" stop-opacity=".9"/>
+                        <stop offset="1" stop-color="#ff8a3d" stop-opacity=".9"/>
+                    </linearGradient>
+                    <filter id="wave-glow" x="-10%" y="-50%" width="120%" height="200%">
+                        <feGaussianBlur stdDeviation="6"/>
+                    </filter>
+                </defs>
+                <path class="wave-fill" d="M0 900 C 300 760, 560 720, 820 690 S 1300 560, 1600 520 L1600 900 Z"/>
+                <path class="wave-fill wave-fill--2" d="M520 900 C 760 760, 980 700, 1180 690 S 1480 660, 1600 640 L1600 900 Z"/>
+                <path class="wave-line wave-line--glow" d="M620 900 C 760 700, 980 610, 1220 560 S 1500 300, 1600 270"/>
+                <path class="wave-line" d="M620 900 C 760 700, 980 610, 1220 560 S 1500 300, 1600 270"/>
+                <path class="wave-line wave-line--thin" d="M900 300 C 1100 160, 1350 110, 1600 100"/>
+                <path class="wave-line wave-line--thin" d="M1050 900 C 1200 760, 1400 700, 1600 690"/>
+            </svg>
+
+            <div class="container hero-dark-grid">
+                <div class="hero-dark-text">
+                    <p class="hero-kicker" data-i18n="introLabel">TRENDAPP GROUP</p>
+                    <h1 class="hero-title">
+                        <span data-i18n="heroLead">İdeyalardan rəqəmsal</span>
+                        <span class="hero-accent" data-i18n="heroAccent">həllərə.</span>
+                    </h1>
+                    <p class="hero-sub" data-i18n="heroSub">Müxtəlif sahələr üçün proqram təminatı və rəqəmsal məhsullar hazırlayan gənc texnologiya şirkətiyik.</p>
+                    <div class="hero-actions">
+                        <a href="#platforms" class="btn btn-primary btn-lg">
+                            <span data-i18n="heroButton">Platformalara bax</span>
+                            <svg class="icon"><use href="#i-arrow"/></svg>
+                        </a>
+                        <a href="#contact" class="arrow-link arrow-link--light">
+                            <span data-i18n="navContact">Əlaqə</span>
+                            <svg class="icon"><use href="#i-arrow"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-scene" aria-hidden="true">
+                    <div class="scene">
+                        <div class="glass glass-window">
+                            <div class="win-bar"><i></i><i></i><i></i></div>
+                            <div class="win-body">
+                                <div class="win-side"><i></i><i></i><i></i><i></i><i></i></div>
+                                <div class="win-main">
+                                    <div class="win-code"><svg viewBox="0 0 120 80"><path d="M38 22 L14 40 L38 58"/><path d="M82 22 L106 40 L82 58"/><path d="M68 12 L52 68"/></svg></div>
+                                    <span class="win-line"></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass glass-chart">
+                            <span class="ln"></span><span class="ln ln--short"></span>
+                            <div class="bars"><i></i><i></i><i></i><i></i><i></i></div>
+                        </div>
+
+                        <div class="glass glass-donut">
+                            <div class="donut"></div>
+                            <div class="lines"><span></span><span></span><span class="short"></span></div>
+                        </div>
+
+                        <div class="glass glass-users">
+                            <svg class="users-ico" viewBox="0 0 64 48"><circle cx="24" cy="14" r="9"/><path d="M6 46c0-11 8-18 18-18s18 7 18 18z"/><circle cx="45" cy="17" r="7" opacity=".7"/><path d="M38 46c1-9 5-14 13-14 7 0 11 5 12 14z" opacity=".7"/></svg>
+                            <div class="lines"><span></span><span class="short"></span></div>
                         </div>
                     </div>
                 </div>
