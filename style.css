@@ -1597,3 +1597,39 @@ a.portfolio-row:hover .portfolio-go {
         max-width: calc(100vw - 32px);
     }
 }
+
+/* Home: thematic photo in the product block */
+
+.photo-wide {
+    margin: 0;
+    overflow: hidden;
+    aspect-ratio: 21 / 9;
+    background: var(--soft);
+}
+
+.photo-wide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 45%;
+}
+
+/* Platforms: upcoming platform after the TrendApp story */
+
+.portfolio--next {
+    margin-top: 112px;
+}
+
+@media (max-width: 720px) {
+    .photo-wide {
+        aspect-ratio: 4 / 3;
+    }
+
+    .photo-wide img {
+        object-position: 70% 50%;
+    }
+
+    .portfolio--next {
+        margin-top: 80px;
+    }
+}
