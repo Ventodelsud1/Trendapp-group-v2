@@ -711,7 +711,7 @@ function initFooterYear() {
 
 function initReveal() {
     const items = document.querySelectorAll(
-        ".strip-item, .stat, .principle, .value-row, .contact-row, .portfolio-row"
+        ".directions article, .principle, .value-row, .contact-row, .portfolio-row, .fact, .audience"
     );
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -771,133 +771,6 @@ function initHeaderShadow() {
 
 
 // ===================================
-// HERO SLIDER
-// ===================================
-
-function initSlider() {
-    const slider = document.getElementById("hero-slider");
-
-    if (!slider) {
-        return;
-    }
-
-    const slides = slider.querySelectorAll(".slide");
-    const counter = slider.querySelector(".slider-count");
-    const progress = slider.querySelector(".slider-progress i");
-    const prev = slider.querySelector(".slider-prev");
-    const next = slider.querySelector(".slider-next");
-    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const delay = 7000;
-    let index = 0;
-    let timer = null;
-
-    function show(i) {
-        index = (i + slides.length) % slides.length;
-
-        slides.forEach(function(slide, n) {
-            const active = n === index;
-            slide.classList.toggle("is-active", active);
-            slide.setAttribute("aria-hidden", active ? "false" : "true");
-            slide.querySelectorAll("a").forEach(function(a) {
-                a.tabIndex = active ? 0 : -1;
-            });
-        });
-
-        slider.dataset.slide = String(index + 1);
-
-        if (counter) {
-            counter.textContent = (index + 1) + " / " + slides.length;
-        }
-
-        if (progress) {
-            progress.style.animation = "none";
-            void progress.offsetWidth;
-            progress.style.animation = "";
-        }
-    }
-
-    function start() {
-        if (reducedMotion) {
-            return;
-        }
-        stop();
-        timer = setInterval(function() {
-            show(index + 1);
-        }, delay);
-        slider.classList.remove("is-paused");
-    }
-
-    function stop() {
-        clearInterval(timer);
-        timer = null;
-        slider.classList.add("is-paused");
-    }
-
-    if (prev) {
-        prev.addEventListener("click", function() { show(index - 1); start(); });
-    }
-
-    if (next) {
-        next.addEventListener("click", function() { show(index + 1); start(); });
-    }
-
-    slider.addEventListener("mouseenter", stop);
-    slider.addEventListener("mouseleave", start);
-    slider.addEventListener("focusin", stop);
-    slider.addEventListener("focusout", start);
-
-    // Swipe on touch screens
-    let touchX = null;
-    slider.addEventListener("touchstart", function(e) { touchX = e.touches[0].clientX; }, { passive: true });
-    slider.addEventListener("touchend", function(e) {
-        if (touchX === null) return;
-        const dx = e.changedTouches[0].clientX - touchX;
-        if (Math.abs(dx) > 50) { show(index + (dx < 0 ? 1 : -1)); start(); }
-        touchX = null;
-    });
-
-    show(0);
-    start();
-}
-
-
-// ===================================
-// COUNTERS
-// ===================================
-
-function initCounters() {
-    const items = document.querySelectorAll("[data-count]");
-
-    if (!("IntersectionObserver" in window)) {
-        return;
-    }
-
-    const observer = new IntersectionObserver(function(entries) {
-        entries.forEach(function(entry) {
-            if (!entry.isIntersecting) return;
-            const el = entry.target;
-            observer.unobserve(el);
-            const target = parseInt(el.dataset.count, 10);
-            const started = performance.now();
-            const duration = 1200;
-
-            function step(now) {
-                const t = Math.min((now - started) / duration, 1);
-                const eased = 1 - Math.pow(1 - t, 3);
-                el.textContent = Math.round(target * eased);
-                if (t < 1) requestAnimationFrame(step);
-            }
-
-            el.textContent = "0";
-            requestAnimationFrame(step);
-        });
-    }, { threshold: 0.5 });
-
-    items.forEach(function(el) { observer.observe(el); });
-}
-
-
-// ===================================
 // START THE WEBSITE
 // ===================================
 
@@ -931,7 +804,5 @@ document.addEventListener("DOMContentLoaded", function() {
     initFooterYear();
     initReveal();
     initHeaderShadow();
-    initSlider();
-    initCounters();
 
 });
